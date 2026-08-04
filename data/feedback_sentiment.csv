@@ -1,0 +1,98 @@
+FeedbackID,Customer Name,Feedback,SentimentScore,SentimentCategory
+1,John Smith,"Excellent service, very satisfied with my policy.",0.778,Positive
+2,Jane Doe,"Had an issue with claim processing, but it was resolved quickly.",0.262,Positive
+3,Emily Johnson,"Very helpful customer service, answered all my questions.",0.475,Positive
+4,Michael Brown,"Premiums are a bit high, but overall a good experience.",0.593,Positive
+5,Sarah Davis,Fast and efficient claims process.,0.421,Positive
+6,David Wilson,"Policy options are confusing, need better explanations.",0.25,Positive
+7,Laura Martinez,"Great value for money, highly recommend.",0.852,Positive
+8,Robert Anderson,"Long wait times on the phone, need improvement.",0.459,Positive
+9,Jessica Thomas,Very satisfied with the coverage offered.,0.475,Positive
+10,Daniel Lee,"Easy to navigate website, found what I needed quickly.",0.44,Positive
+11,Maria Hernandez,"Claims process was a hassle, took too long to get reimbursed.",0.0,Neutral
+12,James Garcia,"Friendly and knowledgeable staff, very pleased.",0.75,Positive
+13,Linda Robinson,"Prices are competitive, but service can be improved.",0.67,Positive
+14,Kevin Clark,"Excellent mobile app, very user-friendly.",0.572,Positive
+15,Angela Lewis,"Had a great experience, would recommend to others.",0.765,Positive
+16,Brian Walker,"Unclear policy terms, need more transparency.",-0.25,Negative
+17,Sandra Hall,"Very quick response time, satisfied with the service.",0.421,Positive
+18,Matthew Young,"Had to follow up multiple times for claim status, frustrating.",-0.44,Negative
+19,Kimberly King,Impressed with the range of policies available.,0.477,Positive
+20,William Wright,"Customer service was not helpful, need better training.",-0.577,Negative
+21,Megan Lopez,Smooth and easy renewal process.,0.44,Positive
+22,Christopher Hill,"Had a minor issue with billing, but it was resolved.",0.262,Positive
+23,Amanda Scott,"Policy rates increased without notice, not happy.",0.554,Positive
+24,Joshua Green,"Great coverage options, very happy with my choice.",0.844,Positive
+25,Stephanie Adams,"Website could be more intuitive, had trouble finding information.",-0.452,Negative
+26,Andrew Baker,"Professional and courteous staff, very satisfied.",0.75,Positive
+27,Rachel Nelson,Took too long to get a response to my inquiry.,0.0,Neutral
+28,Justin Carter,Very satisfied with the claim settlement process.,0.475,Positive
+29,Nicole Mitchell,"Found a better rate elsewhere, but service was good here.",0.7,Positive
+30,Ryan Perez,Policy documents are too lengthy and complex.,0.0,Neutral
+31,Michelle Roberts,"Excellent customer support, very responsive.",0.848,Positive
+32,Eric Turner,"Had an issue with auto-renewal, but it was fixed promptly.",0.0,Neutral
+33,Brittany Phillips,"Convenient payment options, very pleased.",0.493,Positive
+34,Anthony Campbell,Had trouble understanding the coverage details.,-0.402,Negative
+35,Heather Parker,Very happy with the overall service and coverage.,0.612,Positive
+36,Jason Evans,Claims process was straightforward and quick.,0.0,Neutral
+37,Lauren Edwards,"Policy premiums are reasonable, satisfied.",0.421,Positive
+38,Aaron Collins,"Website was down when I needed to access my account, inconvenient.",-0.34,Negative
+39,Kelly Stewart,Great experience with the customer service team.,0.625,Positive
+40,Gregory Sanchez,"Found the perfect policy for my needs, very satisfied.",0.778,Positive
+41,Victoria Morris,Took too long to receive my policy documents.,0.0,Neutral
+42,Benjamin Rogers,"Smooth claim process, very pleased with the outcome.",0.493,Positive
+43,Katherine Reed,"Policy options are good, but need more customization.",0.238,Positive
+44,Samuel Cook,"Customer service was not very helpful, disappointing.",0.073,Positive
+45,Christine Morgan,"Premiums are a bit high, but good coverage options.",0.593,Positive
+46,Timothy Bell,Very satisfied with the ease of managing my policy online.,0.68,Positive
+47,Teresa Murphy,"Claims process was a bit confusing, but overall good service.",0.527,Positive
+48,Edward Rivera,"Had an issue with my claim, but it was resolved satisfactorily.",0.665,Positive
+49,Samantha Cooper,"Easy to understand policy terms, very happy.",0.784,Positive
+50,Nathan Bailey,Customer service response time could be better.,0.44,Positive
+51,Amy Rivera,"Found a better policy with another company, but service here was good.",0.7,Positive
+52,Patrick Richardson,Policy renewal process was smooth and hassle-free.,0.0,Neutral
+53,Deborah Cox,"Friendly and helpful customer service, very satisfied.",0.844,Positive
+54,Jonathan Wood,Had to wait too long for claim approval.,0.477,Positive
+55,Melissa Diaz,"Excellent coverage options, very pleased with my policy.",0.784,Positive
+56,Stephen Long,Customer service was rude and unhelpful.,-0.459,Negative
+57,Rebecca Hughes,Policy terms are clear and easy to understand.,0.67,Positive
+58,Adam Foster,Had a great experience with the claims department.,0.625,Positive
+59,Sharon Bryant,"Premiums are affordable, very satisfied.",0.475,Positive
+60,Jeremy Ross,Customer service was not very knowledgeable.,0.0,Neutral
+61,Dorothy Peterson,"Easy to file a claim, very pleased with the service.",0.726,Positive
+62,Bryan Torres,"Had an issue with billing, but it was resolved quickly.",0.262,Positive
+63,Hannah Reed,"Great policy options, very happy with my choice.",0.844,Positive
+64,Frank Henderson,"Long wait times for customer service, need improvement.",0.459,Positive
+65,Rachel Washington,"Found the perfect policy for my needs, very satisfied.",0.778,Positive
+66,Bradley Brooks,"Claims process was very efficient, happy with the outcome.",0.795,Positive
+67,Allison Sanders,Had trouble accessing my account online.,-0.402,Negative
+68,Mark Price,"Excellent customer support, very responsive.",0.848,Positive
+69,Anna Bennett,"Policy rates are a bit high, but good coverage.",0.593,Positive
+70,Zachary Barnes,Very satisfied with the overall service.,0.475,Positive
+71,Tammy Rogers,Took too long to get a response to my inquiry.,0.0,Neutral
+72,Christian Kelly,"Easy to navigate website, found what I needed quickly.",0.44,Positive
+73,Marissa Howard,"Had an issue with claim processing, but it was resolved quickly.",0.262,Positive
+74,Paul Russell,"Very helpful customer service, answered all my questions.",0.475,Positive
+75,Victoria Griffin,"Premiums are a bit high, but overall a good experience.",0.593,Positive
+76,Dennis Patterson,Fast and efficient claims process.,0.421,Positive
+77,Kaitlyn Coleman,"Policy options are confusing, need better explanations.",0.25,Positive
+78,Mark Simmons,"Great value for money, highly recommend.",0.852,Positive
+79,Laura Foster,"Long wait times on the phone, need improvement.",0.459,Positive
+80,Matthew Hayes,Very satisfied with the coverage offered.,0.475,Positive
+81,Susan Watson,"Easy to navigate website, found what I needed quickly.",0.44,Positive
+82,Travis Kim,"Claims process was a hassle, took too long to get reimbursed.",0.0,Neutral
+83,Julia Price,"Friendly and knowledgeable staff, very pleased.",0.75,Positive
+84,Steven Rivera,"Prices are competitive, but service can be improved.",0.67,Positive
+85,Melissa Patterson,"Excellent mobile app, very user-friendly.",0.572,Positive
+86,James Turner,"Had a great experience, would recommend to others.",0.765,Positive
+87,Maria Phillips,"Unclear policy terms, need more transparency.",-0.25,Negative
+88,Charles Russell,"Very quick response time, satisfied with the service.",0.421,Positive
+89,Olivia Coleman,"Had to follow up multiple times for claim status, frustrating.",-0.44,Negative
+90,Zachary Butler,Impressed with the range of policies available.,0.477,Positive
+91,Grace Perry,"Customer service was not helpful, need better training.",-0.577,Negative
+92,Justin Lee,Smooth and easy renewal process.,0.44,Positive
+93,Jennifer Cox,"Had a minor issue with billing, but it was resolved.",0.262,Positive
+94,Tyler Collins,"Policy rates increased without notice, not happy.",0.554,Positive
+95,Amanda Bailey,"Great coverage options, very happy with my choice.",0.844,Positive
+96,Raymond Howard,"Website could be more intuitive, had trouble finding information.",-0.452,Negative
+97,Tiffany Carter,"Professional and courteous staff, very satisfied.",0.75,Positive
