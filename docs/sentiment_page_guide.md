@@ -49,3 +49,19 @@ df["SentimentCategory"] = df["SentimentScore"].apply(
 # Save updated dataset
 df.to_csv("feedback_sentiment.csv", index=False)
 ```
+
+## Word Cloud Visualization
+
+Power BI does not include a built-in Word Cloud visual. Therefore, the **Word Cloud** custom visual was **downloaded manually from the Microsoft AppSource (Visuals Marketplace)** and imported into the report.
+
+### Steps
+
+1. Open **Power BI Desktop**.
+2. In the **Visualizations** pane, click the **More visuals (...)** icon.
+3. Select **Get more visuals** to open Microsoft AppSource.
+4. Search for **"Word Cloud"**.
+5. Download and import the visual into the report.
+6. Add the **Feedback** field to the Word Cloud visual to display the most frequently occurring words in customer feedback.
+
+The Word Cloud complements the sentiment analysis by highlighting the terms customers mention most often, making it easier to identify recurring topics and common themes.
+
