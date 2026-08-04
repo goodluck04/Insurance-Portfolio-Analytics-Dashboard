@@ -119,4 +119,4 @@ insurance-claims-dashboard/
 ## 👤 Author
 
 **Goodluck**
-[LinkedIn](http://linkedin.com/in/goodluck04) · [GitHub](http://github.com/goodluck04) · [Portfolio](https://cv-chi-bice.vercel.app)
+[LinkedIn](http://linkedin.com/in/goodluck04) · [GitHub](http://github.com/goodluck04) · [Portfolio](https://goodluck04.github.io/)
